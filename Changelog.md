@@ -1,13 +1,11 @@
-# Changelog
+# v0.2.0+1 (Beta)
 
-### v0.2.0+1 (Beta)
-
-##### New
+### New
 
 - `[Clients]` Support for SABnzbd
 - `[Changelog]` Implemented a changelog
 
-##### Fixes
+### Fixes
 
 - `[Home]` Fixed quick links not expanding to fill display width
 - `[Home]` Fixed services that had over 3 digits causing an overflow
@@ -17,7 +15,7 @@
 - `[DateTime]` Fixed cases where datetime string couldn't be parsed
 - `[System]` Fixed version checking consistency
 
-##### Tweaks
+### Tweaks
 
 - `[Settings]` Removed feature requests, folded it into bug reports
 - `[UI]` Reduced snackbar duration
@@ -25,26 +23,24 @@
 - `[Pro]` Added message about the state of LunaSea Pro
 
 
-### v0.1.5+1 (Beta)
-##### New
+# v0.1.5+1 (Beta)
 
+### New
 - `[UI]` Use iOS-styled scrollbar for lists
 - `[Firebase]` Ability to delete Firebase backups
 
-##### Fixes
+### Fixes
 - `[Lidarr]` Fixed Lidarr missing search
 - `[Profiles]` Fixed cases where deleting a profile could delete other profiles
 
-##### Tweaks
-
+### Tweaks
 - `[UI]` Changed most buttons to floating action buttons (FABs)
 - `[UI]` Titles are now left-aligned
 - `[UI]` Updated colours
 
-### v0.1.0+1 (Beta)
+# v0.1.0+1 (Beta)
 
-###### New
-
+### New
 - `[Automation]` Support for Lidarr
 - `[Automation]` Support for Radarr
 - `[Automation]` Support for Sonarr
