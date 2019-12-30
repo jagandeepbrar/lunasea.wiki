@@ -23,7 +23,7 @@
 4. Copy your team ID, and go into the `ios` folder and copy `ExportOptions.plist.sample` to `ExportOptions.plist`
 5. Open `ExportOptions.plist` and insert your team ID in the correct location (Marked with comments in the sample file)
 
-### Step 3: Build the project
+### Step 3: Build the Project
 
 1. In the root of the project, run `build_ipa`
 2. Once completed, in the root of the project you should have an IPA file, `LunaSea.ipa`
