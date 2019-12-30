@@ -1,12 +1,10 @@
 # v0.2.0+1 (Beta)
 
 ### New
-
 - `[Clients]` Support for SABnzbd
 - `[Changelog]` Implemented a changelog
 
 ### Fixes
-
 - `[Home]` Fixed quick links not expanding to fill display width
 - `[Home]` Fixed services that had over 3 digits causing an overflow
 - `[Lidarr]` Fixed some artists showing no albums
@@ -16,7 +14,6 @@
 - `[System]` Fixed version checking consistency
 
 ### Tweaks
-
 - `[Settings]` Removed feature requests, folded it into bug reports
 - `[UI]` Reduced snackbar duration
 - `[UI]` Tweaked snackbar design
