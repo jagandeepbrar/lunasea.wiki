@@ -36,3 +36,15 @@
 4. Under the "Installed Apps" section of your device, hit `+`
 5. Select the recently built .ipa file
 6. Wait for installation to complete
+
+### Pod Install Failed?
+
+Try executing the following in the root of the project:
+
+```
+flutter clean
+rm -rf ios/Pods
+rm -rf ios/.symlinks
+rm -rf ios/Flutter/Flutter.framework
+rm -rf ios/Flutter/Flutter.podspec
+```
