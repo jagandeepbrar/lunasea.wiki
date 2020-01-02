@@ -1,4 +1,4 @@
-> A more fleshed-out installation guide with images will be added soon!
+> A more fleshed-out build guide with images will be added soon!
 
 ### Step 0: Prerequisites
 
