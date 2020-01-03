@@ -1,4 +1,4 @@
-> A more fleshed-out build guide with images will be added soon!
+This guide will help you build LunaSea from the source code with your own signing certificate.
 
 ### Step 0: Prerequisites
 
@@ -6,6 +6,8 @@
 - Flutter installed
 - Xcode installed
 - An Apple ID
+- Very basic Terminal knowledge
+- A text editor (Built-in TextEdit should work fine, but I use VSCode)
 
 ### Step 1: Install Flutter Packages
 
