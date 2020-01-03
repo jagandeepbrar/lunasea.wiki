@@ -82,7 +82,7 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 ### Step 5: On-Device Setup
 
-This is a one time step, but the first time you attempt to run the application you will be prompted with an "Untrusted Developer"
+This is a one time step, but the first time you attempt to run the application you will be prompted with an "Untrusted Developer" prompt telling you to accept the profile for this certificate.
 
 1. Go into Settings on your device
 2. Enter "General" -> "Profiles & Device Management"
