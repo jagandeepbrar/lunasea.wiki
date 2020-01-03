@@ -23,7 +23,7 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 ![Xcode Picture](https://i.imgur.com/A3yPsEb.png)
 
-4. Under "Signing", select the dropdown for the team (Should currently be `Unknown Name (<My Team ID>)
+4. Under "Signing", select the dropdown for the team (Should currently be `Unknown Name (<<My Team ID>>)`
 5. Either add an account (your Apple ID) and select your name, or if already added then simply select your name
 
 > If you are using a free developer account, it will have `(Personal Team)` beside your name
@@ -43,25 +43,63 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 1. Run `flutter build ios` in the root of the project
 2. Wait for the following line: `Automatically signing iOS for device deployment using specified development team in Xcode project: <YOUR TEAM ID>`
-3. Ctrl+C to cancel the operation
+3. Ctrl+C to cancel the operation, since you do not need to finish the build process at this point.
+
+![Flutter build](https://i.imgur.com/ycNZP1R.png)
+
 4. Copy your team ID, and go into the `ios` folder and copy `ExportOptions.plist.sample` to `ExportOptions.plist`
 5. Open `ExportOptions.plist` and insert your team ID in the correct location (Marked with comments in the sample file)
+
+![ExportOptions.plist](https://i.imgur.com/MlDQMoE.png)
+
+6. Save the file (in the `ios` folder) and close your editor
 
 ### Step 3: Build the Project
 
 1. In the root of the project, run `build_ipa`
+ 
+> You may be prompted by your machine to allow access to the signing profile/certificate if you generated a brand-new one
+
 2. Once completed, in the root of the project you should have an IPA file, `LunaSea.ipa`
+
+![Build Output](https://i.imgur.com/xwL6vvd.png)
 
 ### Step 4: Installation
 
 1. Plug in your device
 2. Open Xcode
 3. In the top menu bar, `Window` -> `Devices and Simulators`
+
+![Device & Simulators](https://i.imgur.com/WJFpkFt.png)
+
 4. Under the "Installed Apps" section of your device, hit `+`
 5. Select the recently built .ipa file
 6. Wait for installation to complete
 
-### Pod Install Failed?
+![Device Installed](https://i.imgur.com/g7HL5ln.png)
+
+### Step 5: On-Device Setup
+
+This is a one time step, but the first time you attempt to run the application you will be prompted with an "Untrusted Developer"
+
+1. Go into Settings on your device
+2. Enter "General" -> "Profiles & Device Management"
+3. Under "Developer App", select the profile that has your email (there will probably only be one)
+4. Tap `Trust "Apple Developer: <<Your Email>>"`
+5. And now LunaSea should be able to launch!
+
+![iOS screenshots](https://i.imgur.com/NklKHZz.png)
+
+### Notes
+
+- If using a paid developer profile, the application will remain valid for **365 days**.
+- If using a free developer profile, the application will remain valid for **7 days**.
+- You will need to redo step 4 once a year or once a week (for paid and free accounts respectively).
+- Reinstalling the application will not remove any user data, so your configuration will remain intact.
+
+### Troubleshooting
+
+##### Pod Install Failed?
 
 Try executing the following in the root of the project:
 
