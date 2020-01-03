@@ -1,2 +1,2 @@
 - [Changelog](https://github.com/JagandeepBrar/LunaSea/wiki/Changelog) 
-- [Installation](https://github.com/JagandeepBrar/LunaSea/wiki/Installation)
+- [Build Guide](https://github.com/JagandeepBrar/LunaSea/wiki/Build-Guide)
