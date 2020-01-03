@@ -49,7 +49,7 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 ![Flutter build](https://i.imgur.com/ycNZP1R.png)
 
-4. Copy your team ID, and go into the `ios` folder and copy `ExportOptions.plist.sample` to `ExportOptions.plist`
+4. Copy your team ID, and go into the `ios` folder and make a copy of `ExportOptions.plist.sample`, naming it `ExportOptions.plist`
 5. Open `ExportOptions.plist` and insert your team ID in the correct location (Marked with comments in the sample file)
 
 ![ExportOptions.plist](https://i.imgur.com/MlDQMoE.png)
