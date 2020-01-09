@@ -1,3 +1,26 @@
+# v0.3.2+1 (Beta)
+
+### New
+
+- `[Logger]` Implemented on-device logger
+- `[Logger]` Ability to export logger data to filesystem
+- `[Logger]` Ability to clear all logs
+- `[Logger]` Wrap application in zone to capture fatal crash data
+- `[Updates]` Check for new updates on launch
+- `[-rr]` Ability to search automatically on adding new content
+
+### Fixes
+
+- `[State]` Safe-guarded setting states on unmounted widgets
+- `[Calculations]` Safe-guarded some calculations to prevent dividing by zero 
+
+### Tweaks
+
+- `[-rr]` If release is rejected, clearer way to still download
+- `[Tiles]` Added trailing arrow to signify the ability to view full text preview
+
+---
+
 # v0.3.1+1 (Beta)
 
 ### New
@@ -13,6 +36,8 @@
 ### Tweaks
 - `[Settings]` Host prompts now show tips on correctly entering host URL
 - `[Settings]` Separated testing connection and saving configuration, which allows saving invalid configurations
+
+---
 
 # v0.3.0+1 (Beta)
 
@@ -36,6 +61,8 @@
 - `[Firebase]` Removed cloud firestore
 - `[Sentry]` Removed sentry error logging
 
+---
+
 # v0.2.0+1 (Beta)
 
 ### New
@@ -57,6 +84,7 @@
 - `[UI]` Tweaked snackbar design
 - `[Pro]` Added message about the state of LunaSea Pro
 
+---
 
 # v0.1.5+1 (Beta)
 
@@ -72,6 +100,8 @@
 - `[UI]` Changed most buttons to floating action buttons (FABs)
 - `[UI]` Titles are now left-aligned
 - `[UI]` Updated colours
+
+---
 
 # v0.1.0+1 (Beta)
 
