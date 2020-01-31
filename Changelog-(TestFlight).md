@@ -2,7 +2,7 @@
 
 # v1.0.0
 
-## `Build 22 (Submitted)`
+## `Build 22 (Submitted, Under Review)`
 
 ### New
 
