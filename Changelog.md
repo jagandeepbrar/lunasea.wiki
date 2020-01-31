@@ -1,3 +1,37 @@
+# v0.4.1+1
+
+### New
+
+- `[App Store]` Now available on the App Store!
+
+### Fixes
+
+- `[Radarr]` Fetching catalogue and missing entries could fail
+- `[Permissions]` Disabled a lot of uselessly activated permissions
+
+### Tweaks
+
+- `[Settings]` Removed the ability to check for updates within LunaSea
+- `[Radarr]` Removed faux-search bar from releases tab
+
+# v0.4.0+1 (Beta)
+
+### New
+
+- `[Client]` Support for NZBGet
+- `[Links]` Open links in support apps (if applicable)
+- `[Radarr]` Ability to trigger automatic search for movies
+
+### Fixes
+
+- `[Profiles]` Deleting profiles wouldn't delete stored configuration associated with it
+- `[Radarr]` Releases tab for movie now scrolls correctly with navigation bar
+
+### Tweaks
+
+- `[TextField]` Keyboard action buttons now trigger associated action
+- `[Settings]` Obfuscated API key/password text in lists
+
 # v0.3.2+1 (Beta)
 
 ### New
