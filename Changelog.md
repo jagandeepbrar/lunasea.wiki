@@ -1,4 +1,4 @@
-# v1.0.0+1 (Beta, UNRELEASED)
+# v1.0.0 (Beta, UNRELEASED)
 
 ### New
 
