@@ -1,3 +1,26 @@
+# v1.0.0+1 (Beta, UNRELEASED)
+
+### New
+
+- `[-rr]` When adding new content, checks if content is already in your library
+- `[-rr]` Ability to sort catalogue by size of alphabetical
+
+### Fixes
+
+- `[Radarr]` Fetching quality profiles could fail
+- `[SAB/NZBGet]` Percentage calculation could fail causing a grey screen
+- `[SAB/NZBGet]` Connection error now cancels timer until manual refresh (cleaner logs)
+
+### Tweaks
+
+- `[Build]` Adjusted how build number is presented
+- `[Sonarr]` Now shows size on disk on catalogue page
+- `[Lidarr]` Now shows size on disk on catalogue page
+- `[Settings]` Successful connection test now also triggers save
+- `[Settings]` Save button is now more obvious/clear
+
+---
+
 # v0.4.1+1
 
 ### New
@@ -16,7 +39,7 @@
 
 ---
 
-# v0.4.0+1 (Beta)
+# v0.4.0+1
 
 ### New
 
@@ -36,7 +59,7 @@
 
 ---
 
-# v0.3.2+1 (Beta)
+# v0.3.2+1
 
 ### New
 
@@ -59,7 +82,7 @@
 
 ---
 
-# v0.3.1+1 (Beta)
+# v0.3.1+1
 
 ### New
 
@@ -77,7 +100,7 @@
 
 ---
 
-# v0.3.0+1 (Beta)
+# v0.3.0+1
 
 ### New
 - `[Open Source]` LunaSea is now open-source!
@@ -101,7 +124,7 @@
 
 ---
 
-# v0.2.0+1 (Beta)
+# v0.2.0+1
 
 ### New
 - `[Clients]` Support for SABnzbd
@@ -124,7 +147,7 @@
 
 ---
 
-# v0.1.5+1 (Beta)
+# v0.1.5+1
 
 ### New
 - `[UI]` Use iOS-styled scrollbar for lists
@@ -141,7 +164,7 @@
 
 ---
 
-# v0.1.0+1 (Beta)
+# v0.1.0+1
 
 ### New
 - `[Automation]` Support for Lidarr
