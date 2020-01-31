@@ -2,7 +2,7 @@
 
 # v1.0.0
 
-## `Build 22 (Submitted, Under Review)`
+## `Build 22 (Available)`
 
 ### New
 
@@ -23,7 +23,7 @@
 - `[Settings]` Successful connection test now also triggers save
 - `[Settings]` Save button is now more obvious/clear
 
-## `Build 1 (Available)`
+## `Build 1 (Outdated)`
 
 ### New
 - `[-rr]` When adding new content, checks if content is already in your library
