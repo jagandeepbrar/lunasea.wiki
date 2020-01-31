@@ -14,6 +14,8 @@
 - `[Settings]` Removed the ability to check for updates within LunaSea
 - `[Radarr]` Removed faux-search bar from releases tab
 
+---
+
 # v0.4.0+1 (Beta)
 
 ### New
@@ -31,6 +33,8 @@
 
 - `[TextField]` Keyboard action buttons now trigger associated action
 - `[Settings]` Obfuscated API key/password text in lists
+
+---
 
 # v0.3.2+1 (Beta)
 
