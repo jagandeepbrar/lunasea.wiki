@@ -1,3 +1,1 @@
-- [Changelog](https://github.com/JagandeepBrar/LunaSea/wiki/Changelog) 
-- [Changelog (TestFlight)](https://github.com/JagandeepBrar/LunaSea/wiki/Changelog-(TestFlight))
 - [Build Guide](https://github.com/JagandeepBrar/LunaSea/wiki/Build-Guide)
