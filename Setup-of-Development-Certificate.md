@@ -9,12 +9,6 @@ This guide will help you build LunaSea from the source code with your own signin
 - Very basic Terminal knowledge
 - A text editor (Built-in TextEdit should work fine, but I use VSCode)
 
-### Step 1: Install Flutter Packages
-
-1. In the root of the folder, run `flutter pub get` to install packages needed for LunaSea.
-
-![Terminal Prompt](https://i.imgur.com/KtXqKSe.png)
-
 ### Step 1: Add Your Personal Signing Profile
 
 Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do not open `Runner.xcodeproj` as it will not compile using this file).
@@ -41,7 +35,7 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 9. You can now close Xcode
 
-### Step 2: Set Team Profile
+### (IPA Build Only) Step 2: Set Team Profile
 
 1. Run `flutter build ios` in the root of the project
 2. Wait for the following line: `Automatically signing iOS for device deployment using specified development team in Xcode project: <YOUR TEAM ID>`
@@ -55,42 +49,6 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 ![ExportOptions.plist](https://i.imgur.com/MlDQMoE.png)
 
 6. Save the file (in the `ios` folder) and close your editor
-
-### Step 3: Build the Project
-
-1. In the root of the project, run `build_ipa`
- 
-> You may be prompted by your machine to allow access to the signing profile/certificate if you generated a brand-new one
-
-2. Once completed, in the root of the project you should have an IPA file, `LunaSea.ipa`
-
-![Build Output](https://i.imgur.com/xwL6vvd.png)
-
-### Step 4: Installation
-
-1. Plug in your device
-2. Open Xcode
-3. In the top menu bar, `Window` -> `Devices and Simulators`
-
-![Device & Simulators](https://i.imgur.com/WJFpkFt.png)
-
-4. Under the "Installed Apps" section of your device, hit `+`
-5. Select the recently built .ipa file
-6. Wait for installation to complete
-
-![Device Installed](https://i.imgur.com/g7HL5ln.png)
-
-### Step 5: On-Device Setup
-
-This is a one time step, but the first time you attempt to run the application you will be prompted with an "Untrusted Developer" prompt telling you to accept the profile for this certificate.
-
-1. Go into Settings on your device
-2. Enter "General" -> "Profiles & Device Management"
-3. Under "Developer App", select the profile that has your email (there will probably only be one)
-4. Tap `Trust "Apple Developer: <<Your Email>>"`
-5. And now LunaSea should be able to launch!
-
-![iOS screenshots](https://i.imgur.com/NklKHZz.png)
 
 ### Notes
 
