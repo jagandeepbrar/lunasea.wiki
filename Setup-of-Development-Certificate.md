@@ -1,5 +1,3 @@
-This guide will help you build LunaSea from the source code with your own signing certificate.
-
 ### Step 0: Prerequisites
 
 - A MacOS machine 
@@ -54,7 +52,6 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 - If using a paid developer profile, the application will remain valid for **365 days**.
 - If using a free developer profile, the application will remain valid for **7 days**.
-- You will need to redo step 4 once a year or once a week (for paid and free accounts respectively).
 - Reinstalling the application will not remove any user data, so your configuration will remain intact.
 
 ### Troubleshooting
