@@ -1,2 +1,2 @@
 - [Changelog](https://docs.lunasea.app/development/changelog)
-- [Build Guide](https://github.com/JagandeepBrar/LunaSea/wiki/Build-Guide)
+- [Setup of Development Certificate](https://github.com/LunaSeaApp/LunaSea/wiki/Setup-of-Development-Certificate)
