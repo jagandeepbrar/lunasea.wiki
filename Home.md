@@ -1,2 +1,5 @@
 - [Changelog](https://docs.lunasea.app/development/changelog)
-- [Setup of Development Certificate](https://github.com/LunaSeaApp/LunaSea/wiki/Setup-of-Development-Certificate)
+- iOS
+    - [Setup of Development Certificate](https://github.com/LunaSeaApp/LunaSea/wiki/Setup-of-Development-Certificate)
+- Android
+    - [Configure Keystore](https://github.com/LunaSeaApp/LunaSea/wiki/Configure-Keystore)
