@@ -26,12 +26,16 @@ The generation will ask you for some basic information, as well as a password. P
 
 ### Step 2: Add Keystore Information
 
-In the root of the project, enter the `android` folder and copy the `key.properties.sample` and name it `key.properties`. Here you will enter the **FULL PATH** to your keystore (do not use relative paths or shortcuts like `~`), the password that was used in step 1, etc.
+In the root of the project, enter the `android` folder and open `key.properties.sample`. Here you will enter the **FULL PATH** to your keystore (do not use relative paths or shortcuts like `~`), the password that was used in step 1, etc.
 
 - `storePassword`: Password from step 1
 - `keyPassword`: Same password from step 1
 - `keyAlias`: The chosen alias from step 1
 - `storeFile`: The **FULL PATH** to your keystore
+
+Save the file as `key.properties` inside of `<project root>/android`.
+
+![Keystore Properties](https://i.imgur.com/4wodSN6.png)
 
 ### Troubleshooting
 
