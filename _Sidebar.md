@@ -1,4 +1,5 @@
 - [Changelog](https://docs.lunasea.app/development/changelog)
+- [Licenses](https://github.com/LunaSeaApp/LunaSea/wiki/Licenses)
 - iOS
     - [Setup of Development Certificate](https://github.com/LunaSeaApp/LunaSea/wiki/Setup-of-Development-Certificate)
 - Android
