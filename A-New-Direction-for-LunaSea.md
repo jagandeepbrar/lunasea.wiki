@@ -27,13 +27,13 @@ But there are a lot of positives when it comes to using Dart.
   - This is how I will ultimately implement torrent logic as well. The torrent applications will not directly show up in the application, but be addable via the "generic" type (but still be fully fleshed out).
 - It would allow updates to the logic layer to be stripped out of the App Store, meaning less updates in the App Store and less waiting for approval times.
 - There are many types of authentication types out there, from API keys to username combinations, to client certificates, the list goes on... Every time I want to make a general change to the internal HTTP client, I have to worry about how it communicates with (currently) SIX different services, alongside dozens of user-implemented authentication methods. Having one point of entry will hugely improve the experience, as it would allow the frontend to have a fully fleshed out network controller that I can now guarantee works against with the backend endpoint.
-- It will allow easier management of multiple instances of applications, like the possibility of truly merging multiple Radarr instances into one since this would be invisible to the client.
+- It will allow easier management of multiple instances of applications, like the possibility of truly merging multiple Radarr instances into one, invisible to the client.
 - Allowing the mobile application to focus just on the UI allows for the ability to have a much more fleshed out, enjoyable and modern user experience. This would include things like platform-specific styling, smooth and clean animations, etc.
 
 ## Cons
 
 - Not all users want to install another program on their machine
-  - I understand this, and this was the biggest deterent for starting on this shift in direction, but it is becoming increasingly risk
+  - I understand this, and this was the biggest deterrent for starting on this shift in direction, but it is becoming increasingly risky with each new update
 - It would require a user to ensure that the server tool is updated to be compatible with the frontend
   - I plan on including an autoupdate feature, as well as designing both tools to be intercompatable between versions
 
