@@ -1,4 +1,4 @@
-## Concept
+## Introduction
 
 Ever since getting on the App Store, I have been brainstorming how I can prevent LunaSea from getting removed from the App Store. Applications of this nature have a history of being striken down by Apple. If you try searching for a torrent-related application on the App Store for example, you'll find absolutely nothing.
 
