@@ -19,6 +19,7 @@ But there are a lot of positives when it comes to using Dart.
 - While Dart is a single-threaded language, the HTTP framework that I will be using, [Aqueduct](https://aqueduct.io/), has support for multithreading via Dart's isolates.
 - Using Dart allows for quickly transferring the currently implemented logic without much if any changes required, meaning the initial release of this server-client model should be relatively quick.
 - Dart allows for compiling down to native executables for Windows, MacOS, and Linux. This means users would not need to install SDKs or any other software on their machine, just download, configure, and run!
+- I really enjoy and am really familiar with Dart’s syntax, which means no slowdowns in releases (if anything, this will allow for a much faster release cycle).
 
 ## Pros
 
