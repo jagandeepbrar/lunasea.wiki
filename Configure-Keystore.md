@@ -1,5 +1,3 @@
-# Configure Keystore
-
 ### Step 0: Prerequisites
 
 - Flutter installed
