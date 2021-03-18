@@ -24,12 +24,14 @@ The generation will ask you for some basic information, as well as a password. P
 
 ### Step 2: Add Keystore Information
 
-In the root of the project, enter the `android` folder and open `key.properties.sample`. Here you will enter the **FULL PATH** to your keystore (do not use relative paths or shortcuts like `~`), the password that was used in step 1, etc.
+In the root of the project, enter the `android` folder and copy your previously generated `*.jks` keystone into this folder, and name it `key.jks`.
+
+In the same folder, open `key.properties.sample`. Here you will enter the **FULL PATH** to your keystore (do not use relative paths or shortcuts like `~`), the password that was used in step 1, etc.
 
 - `storePassword`: Password from step 1
 - `keyPassword`: Same password from step 1
 - `keyAlias`: The chosen alias from step 1
-- `storeFile`: The **FULL PATH** to your keystore
+- `storeFile`: Keep it as `../key.jks`
 
 Save the file as `key.properties` inside of `<project root>/android`.
 
