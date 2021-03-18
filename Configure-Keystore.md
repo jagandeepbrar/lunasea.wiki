@@ -11,11 +11,11 @@
 Open a terminal window, and run the following command to build an Android keystore:
 
 ```shell
-keytool -genkey -v -keystore ~/lunasea.jks -keyalg RSA -keysize 2048 -validity 10000 -alias lunasea
+keytool -genkey -v -keystore ~/key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias lunasea
 ```
 
-The key parts to change (if you want) are `-keystore ~/lunasea.jks` and `-alias lunasea`.
-- For `-keystore`, this is where the keystore will be created. In my example I create it at the root of my home directory, with the name `lunasea.jks`. _The file must have the extension `.jks`_.
+The key parts to change (if you want) are `-keystore ~/key.jks` and `-alias lunasea`.
+- For `-keystore`, this is where the keystore will be created. In my example I create it at the root of my home directory, with the name `key.jks`. _The file must have the extension `.jks`_.
 - For `-alias`, this is an internal alias for the keystore. You can name it anything you like, or just keep it as `lunasea`.
 
 The generation will ask you for some basic information, as well as a password. Please ensure you do not forget this password because you will need it in the next step.
