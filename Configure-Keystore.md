@@ -36,18 +36,3 @@ In the same folder, open `key.properties.sample`. Here you will enter the **FULL
 Save the file as `key.properties` inside of `<project root>/android`.
 
 ![Keystore Properties](https://i.imgur.com/4wodSN6.png)
-
-### Troubleshooting
-
-##### Pod Install Failed?
-
-Try executing the following in the root of the project:
-
-```
-flutter clean
-rm -rf ios/Pods
-rm -rf ios/.symlinks
-rm -rf ios/Flutter/Flutter.framework
-rm -rf ios/Flutter/App.framework
-rm -rf ios/Flutter/Flutter.podspec
-```
