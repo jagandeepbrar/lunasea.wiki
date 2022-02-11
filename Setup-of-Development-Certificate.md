@@ -33,21 +33,6 @@ Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do 
 
 9. You can now close Xcode
 
-### (IPA Build Only) Step 2: Set Team Profile
-
-1. Run `flutter build ios` in the root of the project
-2. Wait for the following line: `Automatically signing iOS for device deployment using specified development team in Xcode project: <YOUR TEAM ID>`
-3. Ctrl+C to cancel the operation, since you do not need to finish the build process at this point.
-
-![Flutter build](https://i.imgur.com/ycNZP1R.png)
-
-4. Copy your team ID, and go into the `ios` folder and make a copy of `ExportOptions.plist.sample`, naming it `ExportOptions.plist`
-5. Open `ExportOptions.plist` and insert your team ID in the correct location (Marked with comments in the sample file)
-
-![ExportOptions.plist](https://i.imgur.com/MlDQMoE.png)
-
-6. Save the file (in the `ios` folder) and close your editor
-
 ### Notes
 
 - If using a paid developer profile, the application will remain valid for **365 days**.
