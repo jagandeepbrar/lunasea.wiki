@@ -2,12 +2,12 @@
 
 #### Requirements
 
-1. Flutter Beta Installed
+1. Flutter Installed
 2. [`derry`](https://pub.dev/packages/derry) Installed
-3. Prepare Keys & Certificates
+3. [`flutterfire_cli`](https://pub.dev/packages/flutterfire_cli) Installed and [Configured](https://firebase.flutter.dev/docs/cli)
+4. Prepare Keys & Certificates
     - [Developer Certificate (iOS/macOS only)](https://github.com/LunaSeaApp/LunaSea/wiki/Setup-of-Development-Certificate)
     - [Keystore (Android only)](https://github.com/LunaSeaApp/LunaSea/wiki/Configure-Keystore)
-4. [FlutterFire Configured](https://firebase.flutter.dev/docs/manual-installation#platform-setup) 
 
 #### Developing
 
