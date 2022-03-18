@@ -9,7 +9,7 @@
 
 ### Step 1: Add Your Personal Signing Profile
 
-Go into the `ios` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do not open `Runner.xcodeproj` as it will not compile using this file).
+Go into the `ios` or `macos` folder, and open `Runner.xcworkspace` in Xcode (Ensure you do not open `Runner.xcodeproj` as it will not compile using this file).
 
 1. Select "Runner" in the left-hand pane
 2. Under "Targets", select "Runner"
