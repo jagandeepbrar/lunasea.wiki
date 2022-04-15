@@ -16,7 +16,7 @@
     - `npm install`
 3. Prepare Generated Files
     - `npm run generate`
-4. Start your simulator or plug in your device and ensure you have accepted it is a trusted device
+4. If you want to develop for iOS or Android, start your simulator or plug in your device and ensure you have accepted it is a trusted device
 5. Install LunaSea in development mode on your device or simulator
     - `flutter run`
 
