@@ -1,5 +1,2 @@
-- [Buide Guide](https://github.com/CometTools/LunaSea/wiki/Build-Guide)
-- iOS
-    - [Setup of Development Certificate](https://github.com/CometTools/LunaSea/wiki/Setup-of-Development-Certificate)
-- Android
-    - [Configure Keystore](https://github.com/CometTools/LunaSea/wiki/Configure-Keystore)
+- [Application Documentation](https://docs.lunasea.app)
+- [Developer Guide](https://docs.lunasea.app/v/development-guide/)
